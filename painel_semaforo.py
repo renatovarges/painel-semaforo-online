@@ -191,6 +191,16 @@ cab[1].markdown("**Cor** (🟢 🟡 🔴)")
 cab[2].markdown("**Placar**")
 cab[3].markdown("**Dia · estádio · horário** (vazio = CBF/ge)")
 
+PLACAR_PADRAO = {"🟢": "1x0", "🟡": "2x1", "🔴": "1x1"}   # a favor do mandante; dá para inverter (0x1, 1x2)
+
+
+def _placar_automatico(kcor, kpl):
+    """Ao escolher a cor, o placar entra sozinho — só se o campo estiver vazio ou com um placar automático."""
+    atual = (st.session_state.get(kpl) or "").strip()
+    if atual == "" or atual in PLACAR_PADRAO.values():
+        st.session_state[kpl] = PLACAR_PADRAO.get(st.session_state.get(kcor), "")
+
+
 for h, a in jogos:
     chave = f"{h} x {a}"
     salvo = da_rodada.setdefault(chave, {"cor": "", "placar": "", "info": ""})
@@ -199,11 +209,15 @@ for h, a in jogos:
     c[0].markdown(
         f'<div class="jogo"><img src="{eh}"><span class="t">{h.upper()}</span><span class="x">x</span>'
         f'<span class="t">{a.upper()}</span><img src="{ea}"></div>', unsafe_allow_html=True)
-    atual = INV.get(salvo["cor"])
-    v = c[1].radio(chave, OPC, index=OPC.index(atual) if atual else None, horizontal=True, key=f"cor2|{rod_nome}|{chave}", label_visibility="collapsed")
+    kcor, kpl = f"cor2|{rod_nome}|{chave}", f"pl|{rod_nome}|{chave}"
+    if kcor not in st.session_state:
+        st.session_state[kcor] = INV.get(salvo["cor"])
+    if kpl not in st.session_state:
+        st.session_state[kpl] = salvo["placar"]
+    v = c[1].radio(chave, OPC, horizontal=True, key=kcor, label_visibility="collapsed",
+                   on_change=_placar_automatico, args=(kcor, kpl))
     salvo["cor"] = COR.get(v or "", "")
-    salvo["placar"] = c[2].text_input("placar", salvo["placar"], key=f"pl|{rod_nome}|{chave}", placeholder="",
-                                      label_visibility="collapsed").strip()
+    salvo["placar"] = c[2].text_input("placar", key=kpl, placeholder="", label_visibility="collapsed").strip()
     salvo["info"] = c[3].text_input("info", salvo["info"], key=f"in|{rod_nome}|{chave}", placeholder=_info_auto(h, a) or "ex.: não vale pra rodada",
                                     label_visibility="collapsed").strip()
 _gravar(escolhas)
