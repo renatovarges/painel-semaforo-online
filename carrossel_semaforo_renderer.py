@@ -210,7 +210,7 @@ def jogo_html(rodada, mandante, visitante, cor, placar, seq_h, seq_a, top_h, top
     tit = lambda s: f'<h2 style="margin: 0; text-align: center; {B}; font-weight: 700; font-size: 29px; line-height: 1; color: {V}">{s}</h2>'
     cartao = lambda a, b: f'<div style="background: #fff; {SH}"><div style="padding: 10px 8px 12px">{a}</div>{b}</div>'
     plaq = lambda x, t: (f'<div style="{_ab(x, 376, 310, 60)}; box-sizing: border-box; background: {C}; transform: skewX(-10deg); display: flex; align-items: center; justify-content: center">'
-                         f'<span style="transform: skewX(10deg); {BC}; font-weight: 700; font-size: {46 if len(_rotulo(t)) <= 12 else 38}px; line-height: 1; color: {V}; white-space: nowrap">{_h.escape(_rotulo(t))}</span></div>')
+                         f'<span style="transform: skewX(10deg); {BC}; font-weight: 700; font-size: {46 if len(_rotulo(t)) <= 12 else 38}px; line-height: 1; color: #141618; white-space: nowrap">{_h.escape(_rotulo(t))}</span></div>')
     th, ta = _conta(seq_h), _conta(seq_a)
     nt = not seq_h or not seq_a
     return _pagina(f"cena_{nome_cor}.jpg", f'''
