@@ -180,14 +180,14 @@ def _escudo_mini(time):
 
 # ------------------------------------------------------------------ lista de jogos
 st.subheader(f"{rod_nome} — jogos da rodada")
-OPC = ["🔴", "🟡", "🟢"]
-COR = {"🔴": "Vermelho", "🟡": "Amarelo", "🟢": "Verde"}
+OPC = ["🟢", "🟡", "🔴"]
+COR = {"🟢": "Verde", "🟡": "Amarelo", "🔴": "Vermelho"}
 INV = {v: k for k, v in COR.items()}
 
 LARG = [3.3, 2.2, 1.0, 2.5]
 cab = st.columns(LARG)
 cab[0].markdown("**Jogo**")
-cab[1].markdown("**Cor** (🔴 🟡 🟢)")
+cab[1].markdown("**Cor** (🟢 🟡 🔴)")
 cab[2].markdown("**Placar**")
 cab[3].markdown("**Dia · estádio · horário** (vazio = CBF/ge)")
 
@@ -202,7 +202,7 @@ for h, a in jogos:
     atual = INV.get(salvo["cor"])
     v = c[1].radio(chave, OPC, index=OPC.index(atual) if atual else None, horizontal=True, key=f"cor2|{rod_nome}|{chave}", label_visibility="collapsed")
     salvo["cor"] = COR.get(v or "", "")
-    salvo["placar"] = c[2].text_input("placar", salvo["placar"], key=f"pl|{rod_nome}|{chave}", placeholder="2x1",
+    salvo["placar"] = c[2].text_input("placar", salvo["placar"], key=f"pl|{rod_nome}|{chave}", placeholder="",
                                       label_visibility="collapsed").strip()
     salvo["info"] = c[3].text_input("info", salvo["info"], key=f"in|{rod_nome}|{chave}", placeholder=_info_auto(h, a) or "ex.: não vale pra rodada",
                                     label_visibility="collapsed").strip()
