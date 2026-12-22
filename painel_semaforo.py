@@ -81,10 +81,14 @@ if _senha and not st.session_state.get("liberado"):
 
 st.markdown("""
 <style>
-.block-container { padding-top: 1.6rem; max-width: 1250px; }
+.block-container { padding-top: 1.6rem; max-width: 1400px; }
 h1 { color:#0F3D28; letter-spacing:.01em; }
 .linha-jogo { padding:10px 14px; border-radius:12px; border:1px solid #E3DCC8; background:#FBF8F1; margin-bottom:4px; }
-.nome-jogo { font-weight:700; font-size:1.15rem; color:#0F3D28; padding-top:6px; }
+.jogo { display:flex; align-items:center; gap:8px; white-space:nowrap; overflow:hidden; font-weight:700; font-size:.98rem; color:#0F3D28; }
+.jogo img { width:28px; height:28px; flex-shrink:0; }
+.jogo .t { overflow:hidden; text-overflow:ellipsis; }
+.jogo .x { color:#8A958F; font-weight:400; }
+div[data-testid="stHorizontalBlock"] { border-bottom:1px solid #EEE7D6; padding:2px 0; }
 .contador { font-size:1.05rem; color:#0F3D28; font-weight:600; }
 div[role="radiogroup"] label { font-size:1.05rem !important; }
 </style>
@@ -176,28 +180,28 @@ def _escudo_mini(time):
 
 # ------------------------------------------------------------------ lista de jogos
 st.subheader(f"{rod_nome} — jogos da rodada")
-OPC = ["—", "🔴 Vermelho", "🟡 Amarelo", "🟢 Verde"]
-COR = {"🔴 Vermelho": "Vermelho", "🟡 Amarelo": "Amarelo", "🟢 Verde": "Verde"}
+OPC = ["🔴", "🟡", "🟢"]
+COR = {"🔴": "Vermelho", "🟡": "Amarelo", "🟢": "Verde"}
 INV = {v: k for k, v in COR.items()}
 
-cab = st.columns([2.3, 3.2, 1.1, 2.6])
+LARG = [3.3, 2.2, 1.0, 2.5]
+cab = st.columns(LARG)
 cab[0].markdown("**Jogo**")
-cab[1].markdown("**Cor do semáforo**")
-cab[2].markdown("**Placar ref.**")
+cab[1].markdown("**Cor** (🔴 🟡 🟢)")
+cab[2].markdown("**Placar**")
 cab[3].markdown("**Dia · estádio · horário** (vazio = CBF/ge)")
 
 for h, a in jogos:
     chave = f"{h} x {a}"
     salvo = da_rodada.setdefault(chave, {"cor": "", "placar": "", "info": ""})
-    c = st.columns([2.3, 3.2, 1.1, 2.6])
+    c = st.columns(LARG, vertical_alignment="center")
     eh, ea = _escudo_mini(h), _escudo_mini(a)
     c[0].markdown(
-        f'<div class="nome-jogo"><img src="{eh}" width="30" style="vertical-align:middle"> {h.upper()} '
-        f'<span style="color:#8A958F">x</span> {a.upper()} <img src="{ea}" width="30" style="vertical-align:middle"></div>',
-        unsafe_allow_html=True)
-    atual = INV.get(salvo["cor"], "—")
-    v = c[1].radio(chave, OPC, index=OPC.index(atual), horizontal=True, key=f"cor|{rod_nome}|{chave}", label_visibility="collapsed")
-    salvo["cor"] = COR.get(v, "")
+        f'<div class="jogo"><img src="{eh}"><span class="t">{h.upper()}</span><span class="x">x</span>'
+        f'<span class="t">{a.upper()}</span><img src="{ea}"></div>', unsafe_allow_html=True)
+    atual = INV.get(salvo["cor"])
+    v = c[1].radio(chave, OPC, index=OPC.index(atual) if atual else None, horizontal=True, key=f"cor2|{rod_nome}|{chave}", label_visibility="collapsed")
+    salvo["cor"] = COR.get(v or "", "")
     salvo["placar"] = c[2].text_input("placar", salvo["placar"], key=f"pl|{rod_nome}|{chave}", placeholder="2x1",
                                       label_visibility="collapsed").strip()
     salvo["info"] = c[3].text_input("info", salvo["info"], key=f"in|{rod_nome}|{chave}", placeholder=_info_auto(h, a) or "ex.: não vale pra rodada",
