@@ -1,0 +1,455 @@
+Rodada 1 (27/01, quarta-feira, ou 28/01, quinta-feira)
+Fluminense x Mirassol
+Vasco x Corinthians
+Palmeiras x Fortaleza
+São Paulo x Bahia
+Novorizontino x Coritiba
+Atlético x Juventude
+Grêmio x Red Bull Bragantino
+Athletico-PR x Santos
+Vitória x Cruzeiro
+Vila Nova x Flamengo
+
+Rodada 2 (03/02, quarta-feira, ou 04/02, quinta-feira)
+Flamengo x Athletico-PR
+Red Bull Bragantino x Vitória
+Corinthians x Fluminense
+Santos x Atlético
+Mirassol x Grêmio
+Cruzeiro x Palmeiras
+Juventude x São Paulo
+Coritiba x Vasco
+Bahia x Novorizontino
+Fortaleza x Vila Nova
+
+Rodada 3 (10/02, quarta-feira, ou 11/02, quinta-feira)
+Fluminense x Bahia
+Red Bull Bragantino x Mirassol
+Palmeiras x Vasco
+São Paulo x Cruzeiro
+Novorizontino x Santos
+Atlético x Corinthians
+Grêmio x Flamengo
+Athletico-PR x Juventude
+Vitória x Vila Nova
+Fortaleza x Coritiba
+
+Rodada 4 (17/02, quarta-feira, ou 18/02, quinta-feira)
+Flamengo x Fortaleza
+Vasco x Novorizontino
+Corinthians x Red Bull Bragantino
+Santos x Vitória
+Mirassol x São Paulo
+Cruzeiro x Fluminense
+Juventude x Palmeiras
+Coritiba x Grêmio
+Bahia x Atlético
+Vila Nova x Athletico-PR
+
+Rodada 5 (10/03, quarta-feira, ou 11/03, quinta-feira)
+Fluminense x Grêmio
+Vasco x Flamengo
+Palmeiras x Mirassol
+São Paulo x Corinthians
+Novorizontino x Red Bull Bragantino
+Atlético x Cruzeiro
+Juventude x Vila Nova
+Athletico-PR x Coritiba
+Bahia x Vitória
+Fortaleza x Santos
+
+Rodada 6 (13/03, sábado, 14/03, domingo, ou 15/03, segunda-feira)
+Flamengo x Juventude
+Red Bull Bragantino x Coritiba
+Corinthians x Novorizontino
+Santos x Palmeiras
+Mirassol x Fortaleza
+Cruzeiro x Bahia
+Grêmio x Atlético
+Athletico-PR x Fluminense
+Vitória x São Paulo
+Vila Nova x Vasco
+
+Rodada 7 (20/03, sábado, ou 21/03, domingo)
+Fluminense x Vila Nova
+Vasco x Athletico-PR
+Palmeiras x Flamengo
+São Paulo x Grêmio
+Novorizontino x Vitória
+Atlético x Red Bull Bragantino
+Juventude x Cruzeiro
+Coritiba x Mirassol
+Bahia x Santos
+Fortaleza x Corinthians
+
+Rodada 8 (31/03, quarta-feira, ou 01/04, quinta-feira)
+Fluminense x Atlético
+Red Bull Bragantino x São Paulo
+Corinthians x Coritiba
+Santos x Flamengo
+Mirassol x Bahia
+Cruzeiro x Vasco
+Grêmio x Fortaleza
+Athletico-PR x Novorizontino
+Vitória x Juventude
+Vila Nova x Palmeiras
+
+Rodada 9 (03/04, sábado, 04/04, domingo, ou 05/04, segunda-feira)
+Flamengo x Cruzeiro
+Vasco x Grêmio
+Palmeiras x Athletico-PR
+Santos x São Paulo
+Novorizontino x Mirassol
+Atlético x Vitória
+Juventude x Fluminense
+Coritiba x Vila Nova
+Bahia x Corinthians
+Fortaleza x Red Bull Bragantino
+
+Rodada 10 (10/04, sábado, 11/04, domingo, ou 12/04, segunda-feira)
+Fluminense x Flamengo
+Red Bull Bragantino x Juventude
+Palmeiras x Corinthians
+São Paulo x Novorizontino
+Mirassol x Cruzeiro
+Atlético x Coritiba
+Grêmio x Santos
+Athletico-PR x Fortaleza
+Vitória x Vasco
+Vila Nova x Bahia
+
+Rodada 11 (17/04, sábado, 18/04, domingo, ou 19/04, segunda-feira)
+Flamengo x Vitória
+Vasco x Atlético
+Corinthians x Vila Nova
+Santos x Mirassol
+Novorizontino x Palmeiras
+Cruzeiro x Athletico-PR
+Juventude x Grêmio
+Coritiba x São Paulo
+Bahia x Red Bull Bragantino
+Fortaleza x Fluminense
+
+Rodada 12 (24/04, sábado, 25/04, domingo, ou 26/04, segunda-feira)
+Fluminense x Santos
+Red Bull Bragantino x Cruzeiro
+Corinthians x Juventude
+São Paulo x Vasco
+Mirassol x Flamengo
+Atlético x Vila Nova
+Grêmio x Athletico-PR
+Coritiba x Bahia
+Vitória x Palmeiras
+Fortaleza x Novorizontino
+
+Rodada 13 (01/05, sábado, 02/05, domingo, ou 03/05, segunda-feira)
+Flamengo x Corinthians
+Vasco x Red Bull Bragantino
+Palmeiras x Atlético
+Santos x Coritiba
+Novorizontino x Fluminense
+Cruzeiro x Grêmio
+Juventude x Mirassol
+Athletico-PR x Vitória
+Bahia x Fortaleza
+Vila Nova x São Paulo
+
+Rodada 14 (08/05, sábado, 09/05, domingo, ou 10/05, segunda-feira)
+Fluminense x Vasco
+Red Bull Bragantino x Palmeiras
+Corinthians x Santos
+São Paulo x Athletico-PR
+Novorizontino x Vila Nova
+Atlético x Mirassol
+Grêmio x Vitória
+Coritiba x Cruzeiro
+Bahia x Flamengo
+Fortaleza x Juventude
+
+Rodada 15 (15/05, sábado, 16/05, domingo, ou 17/05, segunda-feira)
+Flamengo x Novorizontino
+Vasco x Bahia
+Palmeiras x São Paulo
+Santos x Red Bull Bragantino
+Mirassol x Corinthians
+Cruzeiro x Fortaleza
+Juventude x Coritiba
+Athletico-PR x Atlético
+Vitória x Fluminense
+Vila Nova x Grêmio
+
+Rodada 16 (22/05, sábado, 23/05, domingo, ou 24/05, segunda-feira)
+Fluminense x Palmeiras
+Red Bull Bragantino x Vila Nova
+Corinthians x Cruzeiro
+Santos x Juventude
+Mirassol x Vasco
+Atlético x São Paulo
+Grêmio x Novorizontino
+Coritiba x Flamengo
+Bahia x Athletico-PR
+Fortaleza x Vitória
+
+Rodada 17 (29/05, sábado, 30/05, domingo, ou 31/05, segunda-feira)
+Flamengo x Red Bull Bragantino
+Vasco x Fortaleza
+Palmeiras x Grêmio
+São Paulo x Fluminense
+Novorizontino x Atlético
+Cruzeiro x Santos
+Juventude x Bahia
+Athletico-PR x Corinthians
+Vitória x Coritiba
+Vila Nova x Mirassol
+
+Rodada 18 (05/06, sábado, ou 06/06, domingo)
+Flamengo x São Paulo
+Red Bull Bragantino x Fluminense
+Corinthians x Vitória
+Santos x Vila Nova
+Mirassol x Athletico-PR
+Cruzeiro x Novorizontino
+Juventude x Vasco
+Coritiba x Palmeiras
+Bahia x Grêmio
+Fortaleza x Atlético
+
+Rodada 19 (16/06, quarta-feira, ou 17/06, quinta-feira)
+Fluminense x Coritiba
+Vasco x Santos
+Palmeiras x Bahia
+São Paulo x Fortaleza
+Novorizontino x Juventude
+Atlético x Flamengo
+Grêmio x Corinthians
+Athletico-PR x Red Bull Bragantino
+Vitória x Mirassol
+Vila Nova x Cruzeiro
+
+Rodada 20 (28/07, quarta-feira, ou 29/07, quinta-feira)
+Flamengo x Vila Nova
+Red Bull Bragantino x Grêmio
+Corinthians x Vasco
+Santos x Athletico-PR
+Mirassol x Fluminense
+Cruzeiro x Vitória
+Juventude x Atlético
+Coritiba x Novorizontino
+Bahia x São Paulo
+Fortaleza x Palmeiras
+
+Rodada 21 (31/07, sábado, 01/08, domingo, ou 02/08, segunda-feira)
+Fluminense x Corinthians
+Vasco x Coritiba
+Palmeiras x Cruzeiro
+São Paulo x Juventude
+Novorizontino x Bahia
+Atlético x Santos
+Grêmio x Mirassol
+Athletico-PR x Flamengo
+Vitória x Red Bull Bragantino
+Vila Nova x Fortaleza
+
+Rodada 22 (04/08, quarta-feira, ou 05/08, quinta-feira)
+Flamengo x Grêmio
+Vasco x Palmeiras
+Corinthians x Atlético
+Santos x Novorizontino
+Mirassol x Red Bull Bragantino
+Cruzeiro x São Paulo
+Juventude x Athletico-PR
+Coritiba x Fortaleza
+Bahia x Fluminense
+Vila Nova x Vitória
+
+Rodada 23 (07/08, sábado, 08/08, domingo, ou 09/08, segunda-feira)
+Fluminense x Cruzeiro
+Red Bull Bragantino x Corinthians
+Palmeiras x Juventude
+São Paulo x Mirassol
+Novorizontino x Vasco
+Atlético x Bahia
+Grêmio x Coritiba
+Athletico-PR x Vila Nova
+Vitória x Santos
+Fortaleza x Flamengo
+
+Rodada 24 (14/08, sábado, 15/08, domingo, ou 16/08, segunda-feira)
+Flamengo x Vasco
+Red Bull Bragantino x Novorizontino
+Corinthians x São Paulo
+Santos x Fortaleza
+Mirassol x Palmeiras
+Cruzeiro x Atlético
+Grêmio x Fluminense
+Coritiba x Athletico-PR
+Vitória x Bahia
+Vila Nova x Juventude
+
+Rodada 25 (25/08, quarta-feira, ou 26/08, quinta-feira)
+Fluminense x Athletico-PR
+Vasco x Vila Nova
+Palmeiras x Santos
+São Paulo x Vitória
+Novorizontino x Corinthians
+Atlético x Grêmio
+Juventude x Flamengo
+Coritiba x Red Bull Bragantino
+Bahia x Cruzeiro
+Fortaleza x Mirassol
+
+Rodada 26 (01/09, quarta-feira, ou 02/09, quinta-feira)
+Flamengo x Palmeiras
+Red Bull Bragantino x Atlético
+Corinthians x Fortaleza
+Santos x Bahia
+Mirassol x Coritiba
+Cruzeiro x Juventude
+Grêmio x São Paulo
+Athletico-PR x Vasco
+Vitória x Novorizontino
+Vila Nova x Fluminense
+
+Rodada 27 (04/09, sábado, 05/09, domingo, ou 06/09, segunda-feira)
+Flamengo x Santos
+Vasco x Cruzeiro
+Palmeiras x Vila Nova
+São Paulo x Red Bull Bragantino
+Novorizontino x Athletico-PR
+Atlético x Fluminense
+Juventude x Vitória
+Coritiba x Corinthians
+Bahia x Mirassol
+Fortaleza x Grêmio
+
+Rodada 28 (11/09, sábado, 12/09, domingo, ou 13/09, segunda-feira)
+Fluminense x Juventude
+Red Bull Bragantino x Fortaleza
+Corinthians x Bahia
+São Paulo x Santos
+Mirassol x Novorizontino
+Cruzeiro x Flamengo
+Grêmio x Vasco
+Athletico-PR x Palmeiras
+Vitória x Atlético
+Vila Nova x Coritiba
+
+Rodada 29 (18/09, sábado, ou 19/09, domingo)
+Flamengo x Fluminense
+Vasco x Vitória
+Corinthians x Palmeiras
+Santos x Grêmio
+Novorizontino x São Paulo
+Cruzeiro x Mirassol
+Juventude x Red Bull Bragantino
+Coritiba x Atlético
+Bahia x Vila Nova
+Fortaleza x Athletico-PR
+
+Rodada 30 (06/10, quarta-feira, ou 07/10, quinta-feira)
+Fluminense x Fortaleza
+Red Bull Bragantino x Bahia
+Palmeiras x Novorizontino
+São Paulo x Coritiba
+Mirassol x Santos
+Atlético x Vasco
+Grêmio x Juventude
+Athletico-PR x Cruzeiro
+Vitória x Flamengo
+Vila Nova x Corinthians
+
+Rodada 31 (09/10, sábado, 10/10, domingo, ou 11/10, segunda-feira)
+Flamengo x Mirassol
+Vasco x São Paulo
+Palmeiras x Vitória
+Santos x Fluminense
+Novorizontino x Fortaleza
+Cruzeiro x Red Bull Bragantino
+Juventude x Corinthians
+Athletico-PR x Grêmio
+Bahia x Coritiba
+Vila Nova x Atlético
+
+Rodada 32 (16/10, sábado, 17/10, domingo, ou 18/10, segunda-feira)
+Fluminense x Novorizontino
+Red Bull Bragantino x Vasco
+Corinthians x Flamengo
+São Paulo x Vila Nova
+Mirassol x Juventude
+Atlético x Palmeiras
+Grêmio x Cruzeiro
+Coritiba x Santos
+Vitória x Athletico-PR
+Fortaleza x Bahia
+
+Rodada 33 (23/10, sábado, 24/10, domingo, ou 25/10, segunda-feira)
+Flamengo x Bahia
+Vasco x Fluminense
+Palmeiras x Red Bull Bragantino
+Santos x Corinthians
+Mirassol x Atlético
+Cruzeiro x Coritiba
+Juventude x Fortaleza
+Athletico-PR x São Paulo
+Vitória x Grêmio
+Vila Nova x Novorizontino
+
+Rodada 34 (27/10, quarta-feira, ou 28/10, quinta-feira)
+Fluminense x Vitória
+Red Bull Bragantino x Santos
+Corinthians x Mirassol
+São Paulo x Palmeiras
+Novorizontino x Flamengo
+Atlético x Athletico-PR
+Grêmio x Vila Nova
+Coritiba x Juventude
+Bahia x Vasco
+Fortaleza x Cruzeiro
+
+Rodada 35 (03/11, quarta-feira, ou 04/11, quinta-feira)
+Flamengo x Coritiba
+Vasco x Mirassol
+Palmeiras x Fluminense
+São Paulo x Atlético
+Novorizontino x Grêmio
+Cruzeiro x Corinthians
+Juventude x Santos
+Athletico-PR x Bahia
+Vitória x Fortaleza
+Vila Nova x Red Bull Bragantino
+
+Rodada 36 (20/11, sábado, 21/11, domingo, ou 22/11, segunda-feira)
+Fluminense x São Paulo
+Red Bull Bragantino x Flamengo
+Corinthians x Athletico-PR
+Santos x Cruzeiro
+Mirassol x Vila Nova
+Atlético x Novorizontino
+Grêmio x Palmeiras
+Coritiba x Vitória
+Bahia x Juventude
+Fortaleza x Vasco
+
+Rodada 37 (27/11, sábado, ou 28/11, domingo)
+Fluminense x Red Bull Bragantino
+Vasco x Juventude
+Palmeiras x Coritiba
+São Paulo x Flamengo
+Novorizontino x Cruzeiro
+Atlético x Fortaleza
+Grêmio x Bahia
+Athletico-PR x Mirassol
+Vitória x Corinthians
+Vila Nova x Santos
+
+Rodada 38 (01/12, quarta-feira)
+Flamengo x Atlético
+Red Bull Bragantino x Athletico-PR
+Corinthians x Grêmio
+Santos x Vasco
+Mirassol x Vitória
+Cruzeiro x Vila Nova
+Juventude x Novorizontino
+Coritiba x Fluminense
+Bahia x Palmeiras
+Fortaleza x São Paulo

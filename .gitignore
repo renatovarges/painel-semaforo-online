@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.html
+Scouts*.xlsx
+ARTES GERADAS/
+input/painel_escolhas.json
+input/detalhes_jogos.json
+
+# guardados em segredo (buscados do repositorio privado quando o site liga)
+assets/fonts/Decalotype-*.otf
+input/foto_renato.png
