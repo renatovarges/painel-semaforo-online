@@ -316,19 +316,14 @@ if st.button("🚦 Gerar todas as artes", type="primary", disabled=falta_planilh
                 tarefas.append((f"1 - Semaforo Premium/{i:02d} - {h} x {a}.png", html, prem.CANVAS_W, prem.CANVAS_H, 2))
 
         if quer_insta and df is not None:
-            import instagram_renderer as ir
-            import capa_semaforo_renderer as cr
+            import carrossel_semaforo_renderer as cs
             import final_semaforo_renderer as fr
-            tarefas.append(("2 - Instagram/00 - Capa.png", cr.generate_cover_html(rodada, jogos), cr.CANVAS_W, cr.CANVAS_H, 3))
+            rot = str(rodada).split(" (")[0]
+            tarefas.append(("2 - Instagram/00 - Capa.png", cs.capa_html(rot, jogos), cs.CANVAS_W, cs.CANVAS_H, 4))
             for i, (h, a, s) in enumerate(completos, 1):
                 dh, da = _dados(df, h, True, n_insta), _dados(df, a, False, n_insta)
-                html = ir.generate_instagram_html(
-                    round_label=rodada, team_home=h, team_away=a, color_theme=s["cor"], placar_ref=s["placar"], num_matches=n_insta,
-                    seq_home=dh["seq"], seq_away=da["seq"], comp_home=dh["comp"], comp_away=da["comp"],
-                    summary_home=dp.get_instagram_summary_phrases(dh["metricas"]),
-                    summary_away=dp.get_instagram_summary_phrases(da["metricas"]),
-                    top_home=dh["top"], top_away=da["top"])
-                tarefas.append((f"2 - Instagram/{i:02d} - {h} x {a}.png", html, ir.CANVAS_W, ir.CANVAS_H, 4))
+                html = cs.jogo_html(rot, h, a, s["cor"], s["placar"], dh["seq"], da["seq"], dh["top"], da["top"], n_insta)
+                tarefas.append((f"2 - Instagram/{i:02d} - {h} x {a}.png", html, cs.CANVAS_W, cs.CANVAS_H, 4))
             js = [(h, a, s["cor"], s["info"] or _info_auto(h, a)) for h, a, s in com_cor]
             tarefas.append((f"2 - Instagram/{len(completos) + 1:02d} - Arte final.png",
                             fr.generate_final_html(rodada, js), fr.CANVAS_W, fr.CANVAS_H, 4))
