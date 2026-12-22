@@ -353,7 +353,6 @@ if st.button("🚦 Gerar todas as artes", type="primary", disabled=falta_planilh
                 previas[nome] = b.getvalue()
             st.session_state["previas"] = previas
             st.session_state["pasta"] = str(pasta)
-            st.session_state.pop("zip_pronto", None)
             barra.progress(1.0, text=f"Pronto! {len(nomes_feitos)} artes geradas.")
     except Exception as exc:
         st.error(f"Falha ao gerar as artes: {exc}")
@@ -361,8 +360,8 @@ if st.button("🚦 Gerar todas as artes", type="primary", disabled=falta_planilh
 PARTES = {"1 - ": ("Premium", "Semáforo Premium"), "2 - ": ("Instagram", "Carrossel do Instagram"), "3 - ": ("Video", "Slides do vídeo (4K)")}
 
 
-def _zip_da_parte(prefixo):
-    pasta = Path(st.session_state["pasta"])
+def _zip_da_parte(prefixo, pasta):
+    pasta = Path(pasta)
     sub = [p for p in pasta.iterdir() if p.is_dir() and p.name.startswith(prefixo)]
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
@@ -379,19 +378,14 @@ if st.session_state.get("previas") and Path(st.session_state.get("pasta", "")).e
         if st.button("📂 Abrir a pasta das artes"):
             os.startfile(st.session_state["pasta"])
     else:
-        st.success("Artes prontas! Baixe cada parte abaixo (uma de cada vez deixa o site mais leve).")
+        st.success("Artes prontas! Clique no botão de cada parte para baixar.")
     cols_b = st.columns(3)
     for col, (prefixo, (rotulo, nome)) in zip(cols_b, PARTES.items()):
         if not any(n.startswith(prefixo) for n in previas):
             continue
-        pronto = st.session_state.get("zip_pronto")
-        if pronto and pronto[0] == prefixo:
-            col.download_button(f"⬇️ Baixar {nome}", pronto[1], file_name=f"Semaforo_{rod_nome.replace(' ', '_')}_{rotulo}.zip",
-                                mime="application/zip", use_container_width=True, key=f"dl_{rotulo}", type="primary")
-        elif col.button(f"📦 Preparar {nome}", use_container_width=True, key=f"prep_{rotulo}"):
-            st.session_state["zip_pronto"] = None
-            st.session_state["zip_pronto"] = (prefixo, _zip_da_parte(prefixo))
-            st.rerun()
+        col.download_button(f"⬇️ Baixar {nome}", (lambda p=prefixo, d=st.session_state["pasta"]: _zip_da_parte(p, d)),
+                            file_name=f"Semaforo_{rod_nome.replace(' ', '_')}_{rotulo}.zip", mime="application/zip",
+                            on_click="ignore", width="stretch", key=f"dl_{rotulo}", type="primary")
     abas = st.tabs(["Semáforo Premium", "Instagram", "Vídeo YouTube"])
     for aba, prefixo in zip(abas, ["1 - ", "2 - ", "3 - "]):
         with aba:
@@ -404,9 +398,5 @@ if st.session_state.get("previas") and Path(st.session_state.get("pasta", "")).e
                     st.image(b, caption=n.split("/")[-1], use_container_width=True)
                     arq = Path(st.session_state["pasta"]) / n
                     if arq.exists():
-                        st.download_button("⬇️ esta arte", arq.read_bytes() if st.session_state.get("ver_" + n) else b"",
-                                           file_name=arq.name, mime="image/png", key="dl1_" + n,
-                                           disabled=not st.session_state.get("ver_" + n))
-                        if not st.session_state.get("ver_" + n) and st.button("preparar", key="pv_" + n):
-                            st.session_state["ver_" + n] = True
-                            st.rerun()
+                        st.download_button("⬇️ Baixar esta arte", (lambda f=arq: f.read_bytes()), file_name=arq.name,
+                                           mime="image/png", key="dl1_" + n, on_click="ignore", width="stretch")

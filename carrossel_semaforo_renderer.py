@@ -193,13 +193,13 @@ def _jogadores(lista):
         r = " ".join(f"{int(round(v))}{s}" for s, v in p.get("scouts_neg", {}).items() if v > 0)
         sc = (f'<div style="{BC}; font-weight: 600; font-size: 25px; line-height: 1; word-spacing: .12em; white-space: nowrap; overflow: hidden">'
               f'<span style="color: #A9DDBD">{g}</span> <span style="color: #F2B3AA">{r}</span></div>') if (g or r) else ""
-        o += (f'<div style="position: relative; height: 120px; box-sizing: border-box; padding-top: 13px; display: flex; flex-direction: column; gap: 8px; {"border-top: 2px solid rgba(244,239,225,.16)" if i else ""}">'
+        o += (f'<div style="position: relative; height: 120px; box-sizing: border-box; padding-top: 13px; display: flex; flex-direction: column; gap: 8px; {"border-top: 2px solid rgba(255,255,255,.12)" if i else ""}">'
               f'<div style="{B}; font-weight: 700; font-size: 31px; line-height: 1; color: #fff; white-space: nowrap; max-width: 300px; overflow: hidden; text-overflow: ellipsis">{_h.escape(str(p["name"]))}</div>'
-              f'<div style="{B}; font-weight: 500; font-size: 20px; line-height: 1; color: #C9D6CD; white-space: nowrap">média {_num(p["media_pts"])} · básica {_num(p["media_bas"])}</div>{sc}'
+              f'<div style="{B}; font-weight: 500; font-size: 20px; line-height: 1; color: #B9BEC2; white-space: nowrap">média {_num(p["media_pts"])} · básica {_num(p["media_bas"])}</div>{sc}'
               f'<div style="position: absolute; right: 0; top: 10px; {B}; font-weight: 800; font-size: 40px; line-height: 1; color: {DC if i == 0 else C}">{_num(p["total_pts"])}</div></div>')
     if not o:
         o = f'<div style="height: 360px; display: flex; align-items: center; justify-content: center; {B}; font-weight: 600; font-size: 24px; color: #C9D6CD">Sem jogadores na planilha</div>'
-    return f'<div style="background: {V}; padding: 4px 26px; {SH}">{o}</div>'
+    return f'<div style="background: linear-gradient(160deg, #26292D, #141618); padding: 4px 26px; box-shadow: 0 6px 14px rgba(0,0,0,.28)">{o}</div>'
 
 
 def jogo_html(rodada, mandante, visitante, cor, placar, seq_h, seq_a, top_h, top_a, n=3):
